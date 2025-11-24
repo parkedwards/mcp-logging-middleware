@@ -19,6 +19,7 @@ mcp.add_middleware(SimpleLoggingMiddleware())
 
 @mcp.tool
 def greet(name: str) -> str:
+    print("IM INSIDE THE GREET TOOL YO!")
     return f"Hello, {name}!"
 
 if __name__ == "__main__":
